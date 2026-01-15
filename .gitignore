@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# FormingSuite
+*.ftc
+*.ftc.bak
+*.log
+
+# UG NX
+*.log
+*.backup
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test files
+test_*
+*.stp
+*.igs
+*.dxf
+
+# Config
+config_local.py
+tipping_data.json
